@@ -18,6 +18,8 @@ c) **So, what would be the "comparative chart" goal?**
 
 As stated above the main objective is to contribute or help in the adoption of the Open Chain Specification in Argentina by explaining with a few key point approved by the member list that the differences of both legal systems are not substantial at the point that with the comparative chart the legal departments do not object their review just because the Curriculum training materials state: "These slides follow US law. Different legal jurisdictions may have different legal requirements. This should be taken into account when using these slides as part of a compliance training program". So, by providing some material with key concepts to the locals they will have a starting point, avoiding any kind of no recommendation without cause, that´s it, that the "notice" does not work as an obstacle that impedes/prevents the revision of the Open Chain Specifications and its evaluation/adoption.  
 
+You can find the chart here: http://ggmalaw.com/OPENCHAIN-CURRICULUM-ARG.xls
+
 Thank you all very much in advance!
 
 Gustavo
