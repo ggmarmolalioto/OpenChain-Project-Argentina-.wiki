@@ -20,12 +20,6 @@ As stated above the main objective is to contribute or help in the adoption of t
 
 So, by providing some material with key concepts to the locals they will have a starting point, avoiding any kind of no recommendation without cause, that´s it, that the "notice" does not work as an obstacle that impedes/prevents the revision of the Open Chain Specifications and its evaluation/adoption.  
 
-You can find the chart here: 
-
-http://ggmalaw.com/OPENCHAIN-CURRICULUM-ARG.xls
-
-http://ggmalaw.com/RemovableSlide%20-Copyright%20Rights-Argentina-Most%20Relevant%20to%20Software.ppt
-
 Thank you all very much in advance!
 
 Gustavo
